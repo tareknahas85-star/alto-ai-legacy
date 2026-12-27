@@ -6,11 +6,16 @@
 <p align="center">
   <a href="https://github.com/tareknahas85-star"><img src="https://img.shields.io/badge/TaNa_Lab-Open_Source-0B192C?style=for-the-badge&logo=github&logoColor=00B4D8" alt="TaNa Lab"></a>
   <a href="https://www.youtube.com/playlist?list=PLYxfE-BY1WZ8"><img src="https://img.shields.io/badge/YouTube-Playlist-F15A24?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Playlist"></a>
-  <a href="https://github.com/tareknahas85-star/Alto-AI/releases/latest"><img src="https://img.shields.io/badge/Download-Latest_Release-00B4D8?style=for-the-badge&logo=github&logoColor=white" alt="Latest Release"></a>
+  <a href="https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest"><img src="https://img.shields.io/badge/Download-Latest_Release-00B4D8?style=for-the-badge&logo=github&logoColor=white" alt="Latest Release"></a>
 </p>
 <!-- TANA-LAB-BRAND-V2-END -->
 
-<h1 align="center">Alto AI</h1>
+> [!IMPORTANT]
+> **هي النسخة القديمة من Alto، ومؤرشفة.** النسخة الجديدة هون: **[alto-ai](https://github.com/tareknahas85-star/alto-ai)** · [⬇️ حمّلها](https://github.com/tareknahas85-star/alto-ai/releases/latest)
+>
+> **This is the old, archived version of Alto.** The new one is here: **[alto-ai](https://github.com/tareknahas85-star/alto-ai)** · [⬇️ Download](https://github.com/tareknahas85-star/alto-ai/releases/latest)
+
+<h1 align="center">Alto AI (Legacy)</h1>
 
 <p align="center">
   <b>Desktop AI agent for Windows and Linux</b><br>
@@ -32,7 +37,7 @@
 </p>
 
 <p align="center">
-  <a href="#english">English</a> &nbsp;·&nbsp; <a href="#arabic">بالعربي</a> &nbsp;·&nbsp; 📘 <a href="https://github.com/tareknahas85-star/Alto-AI/releases/latest/download/Alto-AI-Guide.html">Interactive guide · الدليل التفاعلي</a> &nbsp;·&nbsp; ▶️ <a href="https://www.youtube.com/@tanalabtech">YouTube</a>
+  <a href="#english">English</a> &nbsp;·&nbsp; <a href="#arabic">بالعربي</a> &nbsp;·&nbsp; 📘 <a href="https://github.com/tareknahas85-star/alto-ai-legacy/releases/download/v5.21.58/Alto-AI-Guide.html">Interactive guide · الدليل التفاعلي</a> &nbsp;·&nbsp; ▶️ <a href="https://www.youtube.com/@tanalabtech">YouTube</a>
 </p>
 
 <p align="center">
@@ -52,13 +57,13 @@
 
 | | 📘 Guide · الدليل | Windows | Linux / Ubuntu | Android |
 |---|---|---|---|---|
-| **Latest · آخر نسخة** | [⬇️ Interactive guide · الدليل التفاعلي](https://github.com/tareknahas85-star/Alto-AI/releases/latest/download/Alto-AI-Guide.html) | [⬇️ Installer · المثبّت](https://github.com/tareknahas85-star/Alto-AI/releases/latest/download/Alto-AI-5.21.36-windows-setup.exe) | [⬇️ .deb](https://github.com/tareknahas85-star/Alto-AI/releases/download/v5.21.36/Alto-AI-5.21.39-linux.deb) · [⬇️ AppImage](https://github.com/tareknahas85-star/Alto-AI/releases/download/v5.21.36/Alto-AI-5.21.39-linux.AppImage) | [⬇️ APK](https://github.com/tareknahas85-star/Alto-AI/releases/download/v5.21.9/Alto-AI-5.21.12-android.apk) |
+| **Latest · آخر نسخة** | [⬇️ Interactive guide · الدليل التفاعلي](https://github.com/tareknahas85-star/alto-ai-legacy/releases/download/v5.21.58/Alto-AI-Guide.html) | [⬇️ Installer · المثبّت](https://github.com/tareknahas85-star/alto-ai-legacy/releases/download/v6.0.0/Alto-AI-6.0.0-setup.exe) | [⬇️ .deb](https://github.com/tareknahas85-star/alto-ai-legacy/releases/download/v5.21.58/Alto-AI-5.21.58-linux.deb) · [⬇️ AppImage](https://github.com/tareknahas85-star/alto-ai-legacy/releases/download/v5.21.58/Alto-AI-5.21.58-linux.AppImage) | [⬇️ APK](https://github.com/tareknahas85-star/alto-ai-legacy/releases/download/v5.21.12/Alto-AI-5.21.12-android.apk) |
 
 📘 **Start here:** the interactive guide is one HTML file that works offline on any device. Download it and open it in any browser.
 📘 **ابدأ من هون:** الدليل التفاعلي ملف واحد بيشتغل بلا نت على أي جهاز. نزّلو وافتحو بأي متصفح.
 
-All files, release notes and `SHA256SUMS.txt` are on the [releases page](https://github.com/tareknahas85-star/Alto-AI/releases/latest).
-كل الملفات وملاحظات الإصدار وملف `SHA256SUMS.txt` بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/Alto-AI/releases/latest).
+All files, release notes and `SHA256SUMS.txt` are on the [releases page](https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest).
+كل الملفات وملاحظات الإصدار وملف `SHA256SUMS.txt` بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest).
 
 ---
 
@@ -75,7 +80,7 @@ The chat is in Arabic first, right to left.
 ### Status
 
 It works, but it is a personal project. Download the installer from the
-[latest release](https://github.com/tareknahas85-star/Alto-AI/releases/latest),
+[latest release](https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest),
 or build it yourself. The Windows installer is not signed, so the first time
 Windows SmartScreen shows a warning: press **More info**, then **Run anyway**.
 Every release has a `SHA256SUMS.txt` file so you can check your download.
@@ -146,7 +151,7 @@ Every release has a `SHA256SUMS.txt` file so you can check your download.
 - **Agent results on the desktop.** The Agents page lists every finished run (cloud, phone or scheduled), the same list the phone shows.
 - **Phone notifications built in.** The phone app checks for results in the background and notifies you, with no Firebase and no extra app. ntfy stays as an advanced option.
 - **Free model lists refresh themselves** (APInex and OpenRouter), and the emulator no longer opens by itself at startup.
-Every change is in [CHANGELOG.md](CHANGELOG.md). Every release is on the [releases page](https://github.com/tareknahas85-star/Alto-AI/releases).
+Every change is in [CHANGELOG.md](CHANGELOG.md). Every release is on the [releases page](https://github.com/tareknahas85-star/alto-ai-legacy/releases).
 
 ### What it does
 
@@ -275,7 +280,7 @@ The app ships with **no keys, no accounts and no personal settings**. Everyone w
 downloads it adds their own. Nothing below needs a developer.
 
 1. **Install.** Download the installer from the
-   [latest release](https://github.com/tareknahas85-star/Alto-AI/releases/latest)
+   [latest release](https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest)
    and run it. Windows SmartScreen may warn you (the installer is not signed):
    press **More info**, then **Run anyway**.
 2. **Add at least one model.** Open **الموديلات (Models)** in the side bar, pick a
@@ -311,7 +316,7 @@ phone is only a screen.**
 
 1. Install the desktop app and make sure it works (steps above).
 2. Download **`Alto-AI-5.21.12-android.apk`** from the
-   [latest release](https://github.com/tareknahas85-star/Alto-AI/releases/latest)
+   [latest release](https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest)
    on your phone and install it (Android asks you to allow installing from this
    source once). It is a debug-signed build, not from the Play Store.
 3. On the computer: **Settings ← General ← Phone app**. Turn on **Enable phone
@@ -489,7 +494,7 @@ and the licenses of the libraries it uses are in
 - **نتائج الوكلاء عالكمبيوتر.** صفحة الوكلاء بتعرض كل وكيل خلّص (سحابي، من الموبايل، أو مجدول)، نفس قائمة الموبايل.
 - **إشعارات الموبايل مدمجة.** تطبيق الموبايل بيفحص النتائج بالخلفية وبيبعتلك إشعار، بدون Firebase ولا تطبيق تاني. وntfy بيضل خيار متقدم.
 - **قوائم الموديلات المجانية بتتحدّث لحالها** (APInex وOpenRouter)، والمحاكي ما بيفتح لحالو عند التشغيل.
-كل التفاصيل بملف [CHANGELOG.md](CHANGELOG.md)، وكل نسخة بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/Alto-AI/releases).
+كل التفاصيل بملف [CHANGELOG.md](CHANGELOG.md)، وكل نسخة بـ[صفحة الإصدارات](https://github.com/tareknahas85-star/alto-ai-legacy/releases).
 
 <a id="needs-ar"></a>
 
@@ -512,7 +517,7 @@ and the licenses of the libraries it uses are in
 <details open>
 <summary><b>ويندوز</b></summary>
 
-1. افتح [صفحة الإصدارات](https://github.com/tareknahas85-star/Alto-AI/releases/latest) ونزّل الملف اللي آخرو `windows-setup.exe`.
+1. افتح [صفحة الإصدارات](https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest) ونزّل الملف اللي آخرو `windows-setup.exe`.
 2. دوس عليه دبل كليك لتشغّلو.
 3. ممكن يطلعلك شاشة زرقاء من ويندوز اسمها **SmartScreen** وبتقول "Windows protected your PC". هاد عادي لأنو المثبّت مو موقّع (التوقيع بيكلّف مصاري). دوس **More info** وبعدين **Run anyway**.
 4. كمّل التثبيت وافتح البرنامج. بيطلعلك أيقونة بشريط النظام (جنب الساعة).
@@ -815,7 +820,7 @@ and the licenses of the libraries it uses are in
 **كيف تجهّزو (حوالي 3 دقايق):**
 
 1. ثبّت برنامج الكمبيوتر وتأكد إنو شغّال.
-2. نزّل ملف `Alto-AI-5.21.12-android.apk` من [صفحة الإصدارات](https://github.com/tareknahas85-star/Alto-AI/releases/tag/v5.21.9) عالتلفون وثبّتو. أندرويد بيطلب منك تسمح بالتثبيت من هالمصدر مرة وحدة. هاد ملف تجريبي موقّع debug، مو من متجر Play.
+2. نزّل ملف `Alto-AI-5.21.12-android.apk` من [صفحة الإصدارات](https://github.com/tareknahas85-star/alto-ai-legacy/releases/tag/v5.21.9) عالتلفون وثبّتو. أندرويد بيطلب منك تسمح بالتثبيت من هالمصدر مرة وحدة. هاد ملف تجريبي موقّع debug، مو من متجر Play.
 3. عالكمبيوتر: **الإعدادات ← عام ← تطبيق الموبايل (ربط مشفّر)**. فعّل **فعّل الربط مع الموبايل**. إذا سألك جدار حماية ويندوز، اسمح عالشبكات **الخاصة (Private)**.
 4. دوس **ربط جهاز جديد**، بيطلع **QR**.
 5. افتح التطبيق عالتلفون، بيطلب الكاميرا وبيمسح الـ QR. بيظهر **رمز من 6 أرقام** عالشاشتين. إذا هنّي نفسهم، أكّد عالكمبيوتر.
