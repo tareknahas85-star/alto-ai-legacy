@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/tareknahas85-star"><img src="https://img.shields.io/badge/TaNa_Lab-Open_Source-0B192C?style=for-the-badge&logo=github&logoColor=00B4D8" alt="TaNa Lab"></a>
-  <a href="https://www.youtube.com/playlist?list=PLYxfE-BY1WZ8"><img src="https://img.shields.io/badge/YouTube-Playlist-F15A24?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Playlist"></a>
+  <a href="https://www.youtube.com/@tanalabtech"><img src="https://img.shields.io/badge/YouTube-Channel-F15A24?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel"></a>
   <a href="https://github.com/tareknahas85-star/alto-ai-legacy/releases/latest"><img src="https://img.shields.io/badge/Download-Latest_Release-00B4D8?style=for-the-badge&logo=github&logoColor=white" alt="Latest Release"></a>
 </p>
 <!-- TANA-LAB-BRAND-V2-END -->
@@ -40,16 +40,10 @@
   <a href="#english">English</a> &nbsp;·&nbsp; <a href="#arabic">بالعربي</a> &nbsp;·&nbsp; 📘 <a href="https://github.com/tareknahas85-star/alto-ai-legacy/releases/download/v5.21.58/Alto-AI-Guide.html">Interactive guide · الدليل التفاعلي</a> &nbsp;·&nbsp; ▶️ <a href="https://www.youtube.com/@tanalabtech">YouTube</a>
 </p>
 
-<p align="center">
-  <a href="https://youtu.be/1pAgZwKZ9tk"><img src="https://img.youtube.com/vi/1pAgZwKZ9tk/maxresdefault.jpg" alt="▶️ Watch the full Alto AI walkthrough on YouTube · شوف شرح Alto AI الكامل على يوتيوب" width="70%"></a>
-</p>
-
 ## Videos · الفيديوهات
 
 | | |
 |---|---|
-| ▶️ **Full walkthrough · الشرح الكامل** (3 min · 3 دقايق) | [Watch · شوف](https://youtu.be/1pAgZwKZ9tk) |
-| 📺 **Feature by feature · ميزة بميزة** (9 short episodes · 9 حلقات قصيرة) | [Playlist · القائمة](https://www.youtube.com/playlist?list=PLcNiveD7O_pU) |
 | 🚀 **What's new in 6.0.0 · شو الجديد بـ 6.0.0** | [Changelog · السجل](CHANGELOG.md) |
 | 🔔 **Channel · القناة** | [TaNa Lab on YouTube](https://www.youtube.com/@tanalabtech) |
 
